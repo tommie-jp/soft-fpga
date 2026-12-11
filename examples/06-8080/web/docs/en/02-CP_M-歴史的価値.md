@@ -14,7 +14,7 @@ commercial software industry.
 1974  Intel 8080          ← examples/06-8080 (this directory)
 1975  Altair 8800         ← 8080-based; the stage for CP/M
 1976  CP/M 1.3 released
-1977  CP/M 2.2 (final release)
+1979  CP/M 2.2 (widely used; followed by CP/M 3.0)
 1981  IBM PC / MS-DOS     ← emerged as CP/M's successor
 ```
 
@@ -22,7 +22,7 @@ commercial software industry.
 
 | Item | Details |
 |------|---------|
-| Instruction set | 78 instructions (roughly twice that of the 6502), rich registers (B/C/D/E/H/L/A/F) |
+| Instruction set | 78 instructions (the 6502 has 56), rich registers (B/C/D/E/H/L/A/F) |
 | Memory model | 64 KB flat (no segmentation) |
 | I/O model | Separated via IN/OUT port instructions rather than memory-mapped I/O |
 | OS design | Three-layer structure: BIOS/BDOS/CCP (the prototype of modern OS design) |
@@ -39,13 +39,13 @@ commercial software industry.
 
 ## 5. The Value of vm80a
 
-vm80a is a Verilog RTL whose logic was derived from a decap image of the
-NEC D8080AFC (NEC second-source of the Intel 8080A). It reproduces
+vm80a is a Verilog RTL whose logic was reverse-engineered from die photos of the
+Soviet 580VM80A (a clone of the Intel 8080A). It reproduces
 "the same behavior as the real chip" rather than "8080 operation per the spec sheet."
 
 Because it matches undefined instructions, undefined flag bits, and subtle
-timing differences, **silicon-equivalence verification** using the CPU Exerciser
-by Klaus Dormann and Ian Bartholomew is possible.
+timing differences, **silicon-equivalence verification** using 8080EX1,
+Ian Bartholomew's instruction exerciser for the 8080, is possible.
 
 ## 6. References
 
