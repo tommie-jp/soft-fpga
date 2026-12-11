@@ -31,11 +31,11 @@ soft-FPGA として動かすサンプル。上位レイヤとして CP/M 2.2 を
 
 ## vm80a について
 
-vm80a は NEC D8080AFC のデキャップ画像から起こされた Verilog RTL。
+vm80a はソ連製 580VM80A（Intel 8080A の互換チップ）のダイ写真を解析して起こした Verilog RTL。
 バグ互換（bug-for-bug）・未定義挙動・タイミング・割り込み応答が実機と一致する。
 
 - リポジトリ: `https://github.com/1801BM1/vm80a`
-- ライセンス: MIT
+- ライセンス: CC-BY 3.0（作者: 1801BM1）
 
 ## 参考
 
